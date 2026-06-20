@@ -9,8 +9,8 @@ export default function RootLayout() {
     const colorScheme = useColorScheme()
 
     const [loaded] = useFonts({
-        Cairo_400Regular:require('../assets/fonts/Cairo-Regular.ttf'),
-        Cairo_700Bold:require('../assets/fonts/Cairo-Bold.ttf')
+        NotoArabicRegular:require('../assets/fonts/NotoSansArabic_Condensed-Regular.ttf'),
+        NotoArabicBold:require('../assets/fonts/NotoSansArabic_Condensed-Bold.ttf')
     })
 
     if (!loaded) {
@@ -24,6 +24,5 @@ export default function RootLayout() {
             </Stack>
             <StatusBar style="auto" />
         </ThemeProvider>
-        
     )
 }

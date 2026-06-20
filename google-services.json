@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "468206603479",
+    "project_id": "waffer-741af",
+    "storage_bucket": "waffer-741af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468206603479:android:bef3240c06532727503492",
+        "android_client_info": {
+          "package_name": "com.hamdi.waffer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "468206603479-um0d1b344lsre2q9ts0231j9pmntqi48.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.hamdi.waffer",
+            "certificate_hash": "bbd0663aafd1c0a19189149b81884fc09a32d26e"
+          }
+        },
+        {
+          "client_id": "468206603479-0srr8to43of89jkkcg01lodssm4og9gh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtzpBOr2hOhbthAvjXcokEXRdRrI9_Myo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "468206603479-0srr8to43of89jkkcg01lodssm4og9gh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "468206603479-l3pinvj2v7bparvh97hir47pu73ck6kn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.hamdi.waffer"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

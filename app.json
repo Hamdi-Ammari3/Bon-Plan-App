@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "TShop",
+    "slug": "waffer",
+    "version": "1.0.9",
+    "icon": "./assets/images/logo.png",
+    "scheme": "waffer",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#005bfd"
+    },
+    "newArchEnabled": false,
+    "ios": {
+      "bundleIdentifier": "com.hamdi.waffer",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow TShop to use your location to display shops near to you.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow TShop to use your location to improve your search experience.",
+        "UIBackgroundModes": ["fetch"],
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": ["waffer"]
+          }
+        ]
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyDFykWBtWSbKHvxgyTxntrGadHSk2dzjts"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#005bfd",
+        "foregroundImage": "./assets/images/logo.png",
+        "backgroundImage": "./assets/images/logo.png",
+        "monochromeImage": "./assets/images/logo.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.hamdi.waffer",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDFykWBtWSbKHvxgyTxntrGadHSk2dzjts"
+        }
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/logo.png"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "b2f9824d-47ef-4b8a-aeba-08911dd687f8"
+      }
+    }
+  }
+}
